@@ -1,0 +1,7 @@
+[INFO] Старт симуляции в изолированной среде.
+[INFO] Генерация гипотезы: Hypothesis: infinite_loop detected in subsystem B
+[WARNING] Ошибка самопроверки: Нарушение инварианта стабильности для гипотезы: Hypothesis: infinite_loop detected in subsystem B
+[ERROR] Гипотеза отклонена системой.
+[INFO] Телеметрия - CPU: 0.0%, RAM: 3.9%
+[INFO] Генерация гипотезы: Application of minimal sufficiency principle to data filtering
+[INFO] Гипотеза прошла самопроверку и принята.

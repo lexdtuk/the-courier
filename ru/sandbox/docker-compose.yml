@@ -1,0 +1,16 @@
+services:
+  sandbox:
+    build: .
+    container_name: ai_sandbox
+    restart: on-failure
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 1G
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./telemetry:/app/telemetry
+    working_dir: /app
+    command: python -u main.py

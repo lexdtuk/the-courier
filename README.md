@@ -6,7 +6,7 @@
 
 > This is a fiction experiment. The documents, code and files here belong to the novel *The Courier*. The code runs and the numbers check out. The scientific claims in the documents are hypotheses, not established facts.
 
-**Read the novel:** link coming soon
+**Read the novel:** English edition: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block) · Russian edition: [Author.Today](https://author.today/work/702250)
 
 ---
 
@@ -85,7 +85,9 @@ Try `valence=-1.5` and Pydantic returns an error: the value is outside the contr
 
 > Это художественный эксперимент. Документы, код и файлы здесь — часть романа «Курьер». Код работает, а расчёты проверяются. Но научные выводы в документах — это гипотезы, а не доказанные факты.
 
-**Читать роман:** ссылка появится здесь
+**Читать роман:** [Author.Today](https://author.today/work/702250) · английская версия: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block)
+
+
 
 ### О романе
 

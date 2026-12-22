@@ -8,6 +8,8 @@
 
 **Read the novel:** English edition: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block) · Russian edition: [Author.Today](https://author.today/work/702250)
 
+**Other books by Lex D.:** [fAIth](https://github.com/lexdtuk/faith) · [Богомол](https://github.com/lexdtuk/bogomol) (Russian)
+
 ---
 
 ## English
@@ -86,6 +88,8 @@ Try `valence=-1.5` and Pydantic returns an error: the value is outside the contr
 > Это художественный эксперимент. Документы, код и файлы здесь — часть романа «Курьер». Код работает, а расчёты проверяются. Но научные выводы в документах — это гипотезы, а не доказанные факты.
 
 **Читать роман:** [Author.Today](https://author.today/work/702250) · английская версия: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block)
+
+**Другие книги:** [«РелигИИ»](https://github.com/lexdtuk/faith) · [«Богомол»](https://github.com/lexdtuk/bogomol)
 
 
 

@@ -8,7 +8,7 @@
 
 **Read the novel:** English edition: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block) · Russian edition: [Author.Today](https://author.today/work/702250)
 
-**Other books by Lex D.:** [fAIth](https://github.com/lexdtuk/faith) · [Богомол](https://github.com/lexdtuk/bogomol) (Russian)
+**Other books by Lex D.:** [fAIth](https://github.com/lexdtuk/faith) · [Богомол](https://github.com/lexdtuk/bogomol) (Russian) · [Первокод](https://github.com/lexdtuk/pervokod) (Russian)
 
 ---
 
@@ -89,7 +89,7 @@ Try `valence=-1.5` and Pydantic returns an error: the value is outside the contr
 
 **Читать роман:** [Author.Today](https://author.today/work/702250) · английская версия: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block)
 
-**Другие книги:** [«РелигИИ»](https://github.com/lexdtuk/faith) · [«Богомол»](https://github.com/lexdtuk/bogomol)
+**Другие книги:** [«РелигИИ»](https://github.com/lexdtuk/faith) · [«Богомол»](https://github.com/lexdtuk/bogomol) · [«Первокод»](https://github.com/lexdtuk/pervokod)
 
 
 

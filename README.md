@@ -6,7 +6,7 @@
 
 > This is a fiction experiment. The documents, code and files here belong to the novel *The Courier*. The code runs and the numbers check out. The scientific claims in the documents are hypotheses, not established facts.
 
-**Read the novel:** English edition: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block) · Russian edition: [Author.Today](https://author.today/work/702250)
+**Read the novel:** English edition: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block), [Wattpad](https://www.wattpad.com/story/421730705-the-courier) · Russian edition: [Author.Today](https://author.today/work/702250)
 
 **Other books by Lex D.:** [fAIth](https://github.com/lexdtuk/faith) · [Богомол](https://github.com/lexdtuk/bogomol) (Russian) · [Первокод](https://github.com/lexdtuk/pervokod) (Russian)
 
@@ -81,17 +81,17 @@ python3 -c "import sys; sys.path.insert(0,'agent'); from contracts import *; pri
 
 Try `valence=-1.5` and Pydantic returns an error: the value is outside the contract's bounds.
 
+© 2026 Lex D. All rights reserved.
+
 ---
 
 ## Русский
 
 > Это художественный эксперимент. Документы, код и файлы здесь — часть романа «Курьер». Код работает, а расчёты проверяются. Но научные выводы в документах — это гипотезы, а не доказанные факты.
 
-**Читать роман:** [Author.Today](https://author.today/work/702250) · английская версия: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block)
+**Читать роман:** [Author.Today](https://author.today/work/702250) · английская версия: [Substack](https://lexdtuk.substack.com/p/chapter-1-the-415-block), [Wattpad](https://www.wattpad.com/story/421730705-the-courier)
 
 **Другие книги:** [«РелигИИ»](https://github.com/lexdtuk/faith) · [«Богомол»](https://github.com/lexdtuk/bogomol) · [«Первокод»](https://github.com/lexdtuk/pervokod)
-
-
 
 ### О романе
 
@@ -159,3 +159,7 @@ python3 -c "import sys; sys.path.insert(0,'agent'); from contracts import *; pri
 ```
 
 Попробуйте `valence=-1.5`, и Pydantic вернёт ошибку: значение вышло за границы контракта.
+
+---
+
+© 2026 Лекс Ди. Все права защищены.
